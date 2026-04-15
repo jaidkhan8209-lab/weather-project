@@ -1,0 +1,75 @@
+body {
+        margin: 0;
+        font-family: 'Segoe UI', 'Segoe UI Emoji', sans-serif;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: 0.5s;
+    }
+
+    /* Dynamic Backgrounds */
+    .sunny { background: linear-gradient(135deg, #fbc531, #f5af19); }
+    .cloudy { background: linear-gradient(135deg, #bdc3c7, #2c3e50); }
+    .rainy { background: linear-gradient(135deg, #4facfe, #00f2fe); }
+    .snowy { background: linear-gradient(135deg, #e6dada, #274046); }
+    .thunder { background: linear-gradient(135deg, #373B44, #4286f4); }
+
+    .container {
+        backdrop-filter: blur(15px);
+        background: rgba(255,255,255,0.2);
+        padding: 30px;
+        border-radius: 20px;
+        width: 350px;
+        text-align: center;
+        color: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 { margin-bottom: 20px; }
+
+    input {
+        width: 70%;
+        padding: 10px;
+        border: none;
+        border-radius: 10px;
+        outline: none;
+    }
+
+    button {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 10px;
+        background: #ffffff;
+        color: #333;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .weather { margin-top: 20px; }
+
+    .temp {
+        font-size: 40px;
+        font-weight: bold;
+    }
+
+    .icon img { width: 90px; }
+
+    .extra {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .extra div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
